@@ -26,16 +26,17 @@ Running vLLM on high-performance computing clusters raised inference throughput 
 
 ## Use and Recognition
 
-- Integrated into the Credential Co-writer tool of the MIT Digital Credentials Consortium.
+- Used to add skill metadata to non-degree credentials through the MIT Digital Credentials Consortium's Credential Co-Writer project, a collaboration between GWU, MIT, Western Governors University, and the Open edX platform.
 - Adopted by Northeastern University for internal academic projects involving skills analysis.
+- Used by the Texas Workforce Commission in its Skills Development Fund to compare the skills employees already hold with the skills their employers plan to build.
 - Applied to a large-scale study of Texas syllabi, and analysis built on it supported recommendations on two local training policies for the Texas Workforce Commission.
-- Early prototypes contributed to securing a $250,000 grant from the Walmart Foundation and a $750,000 grant from the Gates Foundation for the broader Program on Skills, Credentials and Workforce Policy at George Washington University.
+- Supported by $1.4 million in grants from the Walmart Foundation and the Gates Foundation.
 - Bronze Award, AI in Education (Higher Education Institutions), QS Reimagine Education Awards 2025.
 - GW Open-Source Student Award, 2025.
 
 ## My Role
 
-I joined the project as its first hire in 2024. I am the first author of the paper and served as primary maintainer, responsible for architecture decisions, releases, and the response to peer review.
+I joined LAiSER in 2024 as its first research assistant, and the project grew to a team of more than a dozen faculty members, staff, research assistants, and volunteers. I am the first author of the paper and served as primary maintainer, responsible for architecture decisions, releases, and the response to peer review.
 
 <div class="row justify-content-center mt-4">
     <div class="col-auto">

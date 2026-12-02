@@ -39,7 +39,7 @@
     - title: "Agent Security Meets Regulatory Reality: A Practitioner Systematization of Autonomous-Agent Threats and Controls in Regulated Financial Systems"
       year: 2026
       description:
-        - "Krishna Mohan Guda Nagavenkata Srinivasa, **Satya Phanindra Kalaga**, and Karthik Guda Vishnu. *Software: Practice and Experience* (Wiley), submitted."
+        - "Krishna Mohan Guda Nagavenkata Srinivasa, **Satya Phanindra Kalaga**, and Karthik Guda Vishnu. *Security and Privacy* (Wiley), submitted."
         - "Contribution: revised the algorithms and several sections, and built the open-source reference implementation."
         - <a href="https://github.com/vectortc/Agentic-Security-Regulated-Finance">Code artifact</a>
 
@@ -73,7 +73,7 @@
         - "**Workforce Analysis**: Developed Neo4j and Plotly visualizations to identify skill gaps across 1,000+ courses and provided recommendations on two local training policies for the Texas Workforce Commission."
         - "**Open-source Engineering**: Primary maintainer of LAiSER GitHub organization (multiple repos) with a team of 7; drove architecture decisions, reusable libraries, and rapid iteration to support reproducible research. Received the 2025 GW OSPO open-source student award for LAiSER."
         - "**Release Quality & DevSecOps**: Led releases for 4+ major versions using GitHub Actions; added CodeQL and Dependabot for automated scanning and alerts; standardized Conventional Commits and Semantic Versioning for transparent collaboration."
-        - "**Research Communication**: Worked with non-technical partners to explain design choices and trade-offs; supported $1M in grant-funded research with the Walmart Foundation and the Gates Foundation, applying NIST AI RMF for risk management."
+        - "**Research Communication**: Worked with non-technical partners to explain design choices and trade-offs; supported $1.4M in grant-funded research with the Walmart Foundation and the Gates Foundation, applying NIST AI RMF for risk management."
 
     - title: Data Science Intern, Data Science for Sustainable Development
       institution: George Washington University, Washington, D.C.
